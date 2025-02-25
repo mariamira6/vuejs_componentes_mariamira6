@@ -14,3 +14,26 @@ export default {
   }
 };
 </script>
+
+<style scoped>
+.repositorios {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  color: white;
+}
+
+.repositorios a {
+  color: #35495e;
+}
+
+.repositorios a:hover {
+  color: #42b983;
+}
+
+.forks {
+  background-color: #42b983;
+  border-radius: 40%;
+  padding: 5px;
+}
+</style>

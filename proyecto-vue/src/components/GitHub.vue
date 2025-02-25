@@ -3,7 +3,6 @@
     <div class="busqueda">
       <input type="text" v-model="nombreUsuario" @keydown.enter="obtenerUsuario"
         placeholder="Introduce un usuario de GitHub" :disabled="buscando" />
-      <button @click="obtenerUsuario" :disabled="buscando">Buscar</button>
     </div>
 
     <p v-if="error" class="error">{{ error }}</p>
@@ -96,4 +95,98 @@ export default {
 };
 </script>
 
-<style scoped></style>
+<style scoped>
+.contenedor {
+  max-width: 90%;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  background-color: white;
+  box-shadow: 2px 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.busqueda {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #35495e;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.error {
+  width: auto;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #ffcccc;
+  color: rgb(71, 8, 13);
+  border: 1px solid red;
+  text-align: center;
+}
+
+.usuario-container {
+  display: flex;
+  gap: 50px;
+  width: 100%;
+  justify-content: center;
+  align-items: space-between;
+  margin-top: 20px;
+}
+
+.usuario {
+  width: 20%;
+  text-align: center;
+  border: 1px solid gray;
+  border-radius: 5px;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+a {
+  color: #35495e;
+}
+
+a:hover {
+  color: #42b983;
+}
+
+button {
+  padding: 10px;
+  background-color: #42b983;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #35495e;
+}
+
+.usuario img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+.repos {
+  width: 80%;
+  border: 1px solid gray;
+  padding: 50px;
+  border-radius: 5px;
+  height: auto;
+}
+
+.repos .repositorios {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+</style>
