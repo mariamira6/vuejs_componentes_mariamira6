@@ -1,6 +1,6 @@
 <template>
-  <div class="container">
-    <h1>Búsqueda de Usuarios en GitHub</h1>
+  <div class="contenedor">
+    <h1>Buscar Usuario en GitHub</h1>
     <GitHub />
   </div>
 </template>
