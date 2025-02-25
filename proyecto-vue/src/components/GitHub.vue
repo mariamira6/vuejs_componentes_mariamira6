@@ -15,11 +15,20 @@
         <a :href="usuario.html_url" target="_blank">Ver perfil en GitHub</a>
         <button @click="obtenerRepos">Repositorios</button>
       </div>
+
+      <div v-if="repos.length > 0" class="repos">
+        <h3>Repositorios</h3>
+        <div v-for="repo in repos" :key="repo.full_name">
+          <GitHubRepo :repo="repo" />
+        </div>
+      </div>
     </div>
   </div>
 </template>
 
 <script>
+import GitHubRepo from './GitHubRepo.vue';
+
 export default {
   components: {
     GitHubRepo
